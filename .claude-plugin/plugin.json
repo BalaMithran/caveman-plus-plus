@@ -1,5 +1,5 @@
 {
   "name": "caveman-plus-plus",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Caveman++: caveman-style compression for thinking and tool-call notes only; replies to the user stay in normal prose."
 }
