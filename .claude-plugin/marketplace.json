@@ -1,0 +1,7 @@
+{
+  "name": "caveman-plus-plus",
+  "owner": { "name": "Bala Mithran" },
+  "plugins": [
+    { "name": "caveman-plus-plus", "source": "./", "description": "Caveman++: terse internal reasoning, normal prose to the user." }
+  ]
+}
